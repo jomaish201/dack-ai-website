@@ -3,202 +3,307 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08090D">
-<meta name="description" content="Meet DACK AI — your intelligent AI assistant.">
 <title>DACK AI — Think Beyond</title>
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  background:#08090D;color:#fff;
-  font-family:Inter,Segoe UI,Arial,sans-serif;
-  overflow-x:hidden
-}
-a{text-decoration:none;color:inherit}
-header{
-  position:sticky;top:0;z-index:10;
-  display:flex;justify-content:space-between;align-items:center;
-  padding:20px 8%;background:#08090Ddf;
-  backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12
-}
-.logo{font-size:23px;font-weight:900;letter-spacing:2px}
-.logo span{color:#ff303b}
-nav{display:flex;gap:28px;color:#b5b5c0;font-size:14px}
-nav a:hover{color:#ff4650}
-.btn{
-  display:inline-block;padding:14px 23px;border-radius:12px;
-  background:#ff303b;color:white;font-weight:800;
-  box-shadow:0 0 25px #ff303b45;transition:.25s
-}
-.btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #ff303b80}
-.hero{
-  min-height:650px;display:flex;align-items:center;
-  justify-content:center;text-align:center;padding:100px 20px;
-  background:radial-gradient(ellipse at 50% 35%,#6b111b45,transparent 55%)
-}
-.hero-content{max-width:850px}
-.tag{
-  display:inline-block;border:1px solid #ff303b66;
-  color:#ff737b;padding:9px 16px;border-radius:30px;
-  font-size:12px;letter-spacing:2px;margin-bottom:25px
-}
-h1{font-size:clamp(45px,8vw,88px);line-height:1.04;font-weight:900}
-h1 span{
-  background:linear-gradient(90deg,#ff303b,#ff9ca2);
-  -webkit-background-clip:text;color:transparent
-}
-.hero p{max-width:600px;margin:25px auto;color:#a7a7b3;font-size:17px;line-height:1.8}
-.hero-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:30px}
-.secondary{border:1px solid #ffffff30;background:#ffffff08}
-.orb{
-  width:150px;height:150px;border-radius:50%;margin:45px auto 0;
-  background:radial-gradient(circle at 30% 25%,#ffd5d8,#ff303b 35%,#700916 75%,#170309);
-  box-shadow:0 0 45px #ff303b90,0 0 100px #ff303b35;
-  animation:pulse 3s infinite ease-in-out
-}
-@keyframes pulse{50%{transform:scale(1.1);box-shadow:0 0 75px #ff303baa,0 0 130px #ff303b55}}
-section{padding:90px 8%}
-.section-title{text-align:center;font-size:38px;margin-bottom:15px}
-.section-sub{text-align:center;color:#9999a5;margin-bottom:45px}
-.features{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px
-}
-.feature{
-  background:linear-gradient(145deg,#171922,#101116);
-  border:1px solid #ffffff12;border-radius:20px;padding:28px;
-  transition:.3s
-}
-.feature:hover{transform:translateY(-7px);border-color:#ff303b88}
-.feature .icon{font-size:30px;margin-bottom:20px}
-.feature h3{margin-bottom:12px}
-.feature p{color:#9999a5;line-height:1.7;font-size:14px}
-.download{
-  text-align:center;border:1px solid #ff303b45;border-radius:25px;
-  background:radial-gradient(ellipse at top,#53121c55,#111219);
-  padding:65px 20px
-}
-.download p{color:#aaa;margin:18px auto 28px;max-width:500px;line-height:1.7}
-.download .btn{margin:5px}
-.note{font-size:12px;color:#777;margin-top:18px}
-footer{
-  padding:35px 8%;border-top:1px solid #ffffff12;
-  display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
-  color:#858591;font-size:13px
-}
-@media(max-width:650px){
-  header{padding:17px 5%}
-  nav{gap:12px;font-size:12px}
-  nav a:nth-child(2){display:none}
-  section{padding:70px 6%}
-  .section-title{font-size:30px}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#08090D;color:white;font-family:Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:#08090dee;border-bottom:1px solid #ffffff15;padding:18px 7%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}.logo span{color:#ff303b}
+nav{display:flex;gap:20px;color:#aaa;font-size:14px}
+.btn{display:inline-block;background:#ff303b;color:white;border:0;border-radius:11px;padding:13px 20px;font-weight:bold;cursor:pointer}
+.hero{text-align:center;padding:100px 20px 85px;background:radial-gradient(ellipse at top,#65131d55,transparent 65%)}
+.tag{display:inline-block;border:1px solid #ff303b77;color:#ff858c;border-radius:30px;padding:8px 15px;font-size:11px;letter-spacing:2px;margin-bottom:23px}
+h1{font-size:clamp(48px,8vw,85px);line-height:1.05}
+h1 span{color:#ff303b}
+.hero p{max-width:600px;margin:22px auto;color:#aaa;line-height:1.8}
+section{padding:75px 7%}
+.section-title{text-align:center;font-size:35px;margin-bottom:15px}
+.section-sub{text-align:center;color:#999;margin-bottom:35px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.feature{background:#151720;border:1px solid #ffffff13;border-radius:18px;padding:25px}
+.feature h3{margin:12px 0}.feature p{color:#999;font-size:14px;line-height:1.7}
+#account,#chat{background:radial-gradient(ellipse at top,#40101844,transparent 70%)}
+.panel{max-width:480px;margin:30px auto;background:#14161f;border:1px solid #ffffff19;border-radius:20px;padding:27px}
+.tabs{display:flex;gap:10px;margin-bottom:22px}
+.tab{flex:1;background:#252733;color:#aaa;border:0;padding:12px;border-radius:9px;cursor:pointer}
+.tab.active{background:#ff303b;color:white}
+.field{width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;background:#0b0c12;border:1px solid #ffffff20;color:white;outline:none}
+.field:focus{border-color:#ff303b}
+label{font-size:13px;color:#bbb}
+.full{width:100%;margin-top:8px}
+.status{text-align:center;color:#ff858c;font-size:13px;margin-top:14px;min-height:20px}
+#chatPanel{max-width:850px;margin:30px auto;background:#14161f;border:1px solid #ffffff19;border-radius:20px;overflow:hidden}
+.chat-head{padding:20px;border-bottom:1px solid #ffffff15;display:flex;justify-content:space-between;align-items:center}
+.chat-head small{color:#999}
+.messages{height:390px;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.bubble{max-width:85%;padding:13px 16px;border-radius:15px;line-height:1.6;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ai{align-self:flex-start;background:#252733}
+.user{align-self:flex-end;background:#a51d29}
+.chat-form{display:flex;gap:10px;padding:15px;border-top:1px solid #ffffff15}
+.chat-form input{flex:1;min-width:0;background:#0b0c12;color:white;border:1px solid #ffffff20;padding:14px;border-radius:10px;outline:none}
+.chat-form button{background:#ff303b;color:white;border:0;border-radius:10px;padding:0 20px;font-weight:bold;cursor:pointer}
+.chat-form button:disabled{opacity:.5}
+.hidden{display:none!important}
+.download{text-align:center;background:#17121a;border:1px solid #ff303b55;border-radius:22px;padding:55px 20px}
+.download p{color:#aaa;margin:18px auto 25px;max-width:500px;line-height:1.7}
+footer{padding:30px 7%;border-top:1px solid #ffffff15;color:#888;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}
+@media(max-width:600px){header{padding:15px 5%}nav{gap:10px;font-size:12px}nav a:nth-child(2){display:none}section{padding:60px 5%}.messages{height:350px}.bubble{max-width:92%}.chat-form{padding:10px}.chat-form button{padding:0 13px}}
 </style>
 </head>
-
 <body>
+
 <header>
-  <a class="logo" href="#">DACK<span> AI</span></a>
-  <nav>
-    <a href="#features">Features</a>
-    <a href="#about">About</a>
-    <a href="#download">Download</a>
-  </nav>
-  <a href="#download" class="btn">Get App</a>
+<a href="#" class="logo">DACK<span> AI</span></a>
+<nav>
+<a href="#features">Features</a>
+<a href="#account">Account</a>
+<a href="#chat">Chat</a>
+</nav>
+<a href="#account" class="btn" id="headerButton">Get Started</a>
 </header>
 
 <main>
-<section class="hero" id="about">
-  <div class="hero-content">
-    <div class="tag">YOUR PERSONAL AI ASSISTANT</div>
-    <h1>Think Beyond.<br><span>Do More.</span></h1>
-    <p>
-      Meet DACK AI — an intelligent assistant designed to help
-      you think, create, explore and get things done.
-    </p>
-    <div class="hero-actions">
-      <a href="#download" class="btn">Download DACK AI</a>
-      <a href="#features" class="btn secondary">Explore Features</a>
-    </div>
-    <div class="orb"></div>
-  </div>
+<section class="hero">
+<div class="tag">YOUR PERSONAL AI ASSISTANT</div>
+<h1>Think Beyond.<br><span>Do More.</span></h1>
+<p>Meet DACK AI — your intelligent assistant for conversations, creativity, learning and productivity.</p>
+<a href="#account" class="btn">Start Using DACK AI</a>
 </section>
 
 <section id="features">
-  <h2 class="section-title">One AI. Many Possibilities.</h2>
-  <p class="section-sub">Everything you need in one intelligent assistant.</p>
+<h2 class="section-title">One AI. Many Possibilities.</h2>
+<p class="section-sub">Everything you need in one intelligent assistant.</p>
+<div class="features">
+<div class="feature"><div>✦</div><h3>Smart Conversations</h3><p>Ask questions and explore ideas with AI.</p></div>
+<div class="feature"><div>🎙️</div><h3>Voice Assistant</h3><p>Interact with your assistant using voice features in the app.</p></div>
+<div class="feature"><div>📷</div><h3>Image Analysis</h3><p>Explore images with AI-powered explanations in the app.</p></div>
+<div class="feature"><div>📄</div><h3>Document Analysis</h3><p>Get help understanding supported documents in the app.</p></div>
+</div>
+</section>
 
-  <div class="features">
-    <div class="feature">
-      <div class="icon">✦</div>
-      <h3>Smart Conversations</h3>
-      <p>Ask questions, explore ideas and get helpful AI responses.</p>
-    </div>
-    <div class="feature">
-      <div class="icon">🎙️</div>
-      <h3>Voice Assistant</h3>
-      <p>Interact with your assistant using voice features.</p>
-    </div>
-    <div class="feature">
-      <div class="icon">📷</div>
-      <h3>Image Analysis</h3>
-      <p>Explore images and get AI-powered explanations.</p>
-    </div>
-    <div class="feature">
-      <div class="icon">📄</div>
-      <h3>Document Analysis</h3>
-      <p>Get assistance understanding supported documents.</p>
-    </div>
-    <div class="feature">
-      <div class="icon">💬</div>
-      <h3>Chat History</h3>
-      <p>Keep track of your conversations and return to them later.</p>
-    </div>
-    <div class="feature">
-      <div class="icon">⚡</div>
-      <h3>Built for Productivity</h3>
-      <p>A clean experience designed to make everyday tasks easier.</p>
-    </div>
-  </div>
+<section id="account">
+<h2 class="section-title">Welcome to DACK AI.</h2>
+<p class="section-sub">Create an account or sign in to start chatting.</p>
+
+<div class="panel" id="authPanel">
+<div class="tabs">
+<button class="tab active" id="loginTab" type="button">Sign In</button>
+<button class="tab" id="registerTab" type="button">Create Account</button>
+</div>
+
+<form id="authForm">
+<div id="nameGroup" class="hidden">
+<label for="name">Your name</label>
+<input class="field" id="name" maxlength="80" placeholder="Your name">
+</div>
+<label for="email">Email address</label>
+<input class="field" id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+<label for="password">Password</label>
+<input class="field" id="password" type="password" minlength="8" maxlength="128" autocomplete="current-password" required placeholder="Enter your password">
+<button class="btn full" id="authButton" type="submit">Sign In</button>
+<p class="status" id="authStatus" role="status"></p>
+</form>
+</div>
+
+<div class="panel hidden" id="signedPanel">
+<h3 id="welcomeText">Welcome!</h3>
+<p style="color:#aaa;margin:12px 0">You are signed in to DACK AI.</p>
+<button class="btn full" id="goChat" type="button">Start Chatting</button>
+<button class="tab full" id="logoutButton" type="button" style="margin-top:10px">Sign Out</button>
+</div>
+</section>
+
+<section id="chat">
+<h2 class="section-title">Talk to DACK AI.</h2>
+<p class="section-sub">Your AI assistant, right here in your browser.</p>
+<div id="chatPanel">
+<div class="chat-head">
+<div><strong>DACK AI ✦</strong><br><small id="chatUser">Sign in to start chatting</small></div>
+<button class="tab" id="chatLogout" type="button">Sign Out</button>
+</div>
+<div class="messages" id="messages" aria-live="polite">
+<div class="bubble ai">Hello! I'm DACK AI. Sign in to start our conversation.</div>
+</div>
+<form class="chat-form" id="chatForm">
+<input id="chatInput" placeholder="Sign in to send a message..." maxlength="12000" autocomplete="off" disabled required>
+<button id="sendButton" type="submit" disabled>Send ➤</button>
+</form>
+<p id="chatStatus" class="status" style="padding:0 12px 12px"></p>
+</div>
 </section>
 
 <section id="download">
-  <div class="download">
-    <div class="tag">DACK AI • WEB & ANDROID</div>
-
-    <h2 class="section-title">Your AI. Everywhere.</h2>
-
-    <p>
-      Experience DACK AI directly in your browser or download
-      the Android app to take your personal AI assistant with you.
-    </p>
-
-    <a href="https://jomaish201.github.io/dack-ai-website/"
-       class="btn"
-       target="_blank"
-       rel="noopener noreferrer">
-       Launch DACK AI Web App
-    </a>
-
-    <a href="dack-ai.apk" class="btn" style="margin-top: 15px;">
-       Download Android APK
-    </a>
-
-    <div class="note">Available on Web • Android</div>
-  </div>
+<div class="download">
+<div class="tag">DACK AI • WEB & ANDROID</div>
+<h2 class="section-title">Your AI. Everywhere.</h2>
+<p>Use DACK AI directly in your browser or download the Android app for more features.</p>
+<a href="#chat" class="btn">Use DACK AI in Browser</a>
+<a href="dack-ai.apk" class="btn">Download Android APK</a>
+</div>
 </section>
-
 </main>
 
 <footer>
-  <div class="logo">DACK<span> AI</span></div>
-  <div>© <span id="year"></span> DACK AI. All rights reserved.</div>
-  <div>Built for a smarter tomorrow.</div>
+<div class="logo">DACK<span> AI</span></div>
+<div>© <span id="year"></span> DACK AI. All rights reserved.</div>
+<div>Built for a smarter tomorrow.</div>
 </footer>
 
 <script>
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const API="https://dack-ai.onrender.com";
+const $=id=>document.getElementById(id);
+
+let token=localStorage.getItem("dack_access_token")||"";
+let mode="login";
+let history=[];
+
+function showStatus(id,message){$(id).textContent=message}
+
+function setMode(next){
+ mode=next;
+ $("loginTab").classList.toggle("active",mode==="login");
+ $("registerTab").classList.toggle("active",mode==="register");
+ $("nameGroup").classList.toggle("hidden",mode!=="register");
+ $("name").required=mode==="register";
+ $("password").autocomplete=mode==="login"?"current-password":"new-password";
+ $("authButton").textContent=mode==="login"?"Sign In":"Create Account";
+ showStatus("authStatus","");
+}
+
+$("loginTab").onclick=()=>setMode("login");
+$("registerTab").onclick=()=>setMode("register");
+
+function updateSession(user){
+ $("authPanel").classList.toggle("hidden",!!user);
+ $("signedPanel").classList.toggle("hidden",!user);
+ $("headerButton").textContent=user?"Open Chat":"Get Started";
+ $("welcomeText").textContent=user?"Welcome, "+(user.name||user.email)+"!":"Welcome!";
+ $("chatUser").textContent=user?user.email:"Sign in to start chatting";
+ $("chatInput").disabled=!user;
+ $("sendButton").disabled=!user;
+ $("chatInput").placeholder=user?"Message DACK AI...":"Sign in to send a message...";
+ $("chatLogout").classList.toggle("hidden",!user);
+ if(user){
+  $("messages").innerHTML="";
+  addBubble("Hello "+(user.name||"there")+"! I'm DACK AI. What would you like to explore today?","ai");
+ }
+}
+
+async function api(path,body,authenticated=false){
+ const headers={"Content-Type":"application/json"};
+ if(authenticated&&token)headers.Authorization="Bearer "+token;
+ const response=await fetch(API+path,{method:"POST",headers,body:JSON.stringify(body)});
+ const data=await response.json().catch(()=>({detail:"The server returned an unreadable response."}));
+ if(!response.ok)throw new Error(data.detail||data.error||"Request failed ("+response.status+").");
+ return data;
+}
+
+$("authForm").addEventListener("submit",async event=>{
+ event.preventDefault();
+ const button=$("authButton");
+ button.disabled=true;
+ button.textContent="Please wait...";
+ showStatus("authStatus","Connecting to DACK AI...");
+ try{
+  const body={email:$("email").value.trim(),password:$("password").value};
+  let result;
+  if(mode==="register"){
+   body.name=$("name").value.trim();
+   result=await api("/auth/register",body);
+  }else{
+   result=await api("/auth/login",body);
+  }
+  if(!result.access_token)throw new Error("The server did not return an access token.");
+  token=result.access_token;
+  localStorage.setItem("dack_access_token",token);
+  updateSession(result.user||{email:body.email,name:body.name||""});
+  showStatus("authStatus","Signed in successfully!");
+  location.hash="chat";
+ }catch(error){
+  showStatus("authStatus",error.message);
+ }finally{
+  button.disabled=false;
+  button.textContent=mode==="login"?"Sign In":"Create Account";
+ }
+});
+
+function addBubble(text,type){
+ const bubble=document.createElement("div");
+ bubble.className="bubble "+type;
+ bubble.textContent=text;
+ $("messages").appendChild(bubble);
+ $("messages").scrollTop=$("messages").scrollHeight;
+ return bubble;
+}
+
+async function signOut(){
+ if(token){
+  try{await fetch(API+"/auth/logout",{method:"POST",headers:{Authorization:"Bearer "+token}})}catch(e){}
+ }
+ token="";
+ history=[];
+ localStorage.removeItem("dack_access_token");
+ $("messages").innerHTML="";
+ addBubble("You have signed out. Sign in again to chat.","ai");
+ updateSession(null);
+ location.hash="account";
+}
+$("logoutButton").onclick=signOut;
+$("chatLogout").onclick=signOut;
+$("goChat").onclick=()=>location.hash="chat";
+
+$("chatForm").addEventListener("submit",async event=>{
+ event.preventDefault();
+ const message=$("chatInput").value.trim();
+ if(!message||!token)return;
+
+ addBubble(message,"user");
+ $("chatInput").value="";
+ $("chatInput").disabled=true;
+ $("sendButton").disabled=true;
+ showStatus("chatStatus","DACK AI is thinking...");
+
+ try{
+  const result=await api("/chat",{message,history},true);
+  const reply=result.reply;
+  if(typeof reply!=="string"||!reply.trim())throw new Error("DACK AI returned an empty response.");
+  addBubble(reply,"ai");
+  history.push({role:"user",content:message},{role:"assistant",content:reply});
+  history=history.slice(-12);
+  showStatus("chatStatus","");
+ }catch(error){
+  addBubble(error.message,"ai");
+  if(error.message.toLowerCase().includes("session")||error.message.toLowerCase().includes("sign in")){
+   await signOut();
+  }
+  showStatus("chatStatus","Message could not be sent.");
+ }finally{
+  $("chatInput").disabled=!token;
+  $("sendButton").disabled=!token;
+  $("chatInput").focus();
+ }
+});
+
+async function restoreSession(){
+ if(!token){updateSession(null);return;}
+ try{
+  const response=await fetch(API+"/auth/me",{headers:{Authorization:"Bearer "+token}});
+  if(!response.ok)throw new Error("Session expired");
+  const data=await response.json();
+  updateSession(data.user);
+ }catch(error){
+  token="";
+  localStorage.removeItem("dack_access_token");
+  updateSession(null);
+ }
+}
+setMode("login");
+restoreSession();
 </script>
 </body>
 </html>
