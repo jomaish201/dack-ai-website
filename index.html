@@ -165,24 +165,30 @@ footer{
 
 <section id="download">
   <div class="download">
-    <div class="tag">DACK AI FOR ANDROID</div>
-    <h2 class="section-title">Your AI. Your Device.</h2>
+    <div class="tag">DACK AI • WEB & ANDROID</div>
+
+    <h2 class="section-title">Your AI. Everywhere.</h2>
+
     <p>
-      Get the DACK AI Android app and experience your personal
-      AI assistant wherever you go.
+      Experience DACK AI directly in your browser or download
+      the Android app to take your personal AI assistant with you.
     </p>
-  <a href="#" class="btn" id="downloadBtn">Download APK</a>
 
-<a href="https://jomaish201.github.io/dack-ai-website/"
-   class="btn"
-   target="_blank"
-   rel="noopener noreferrer"
-   style="margin-top: 15px; display: inline-block;">
-   Open DACK AI Web App
-</a>
+    <a href="https://jomaish201.github.io/dack-ai-website/"
+       class="btn"
+       target="_blank"
+       rel="noopener noreferrer">
+       Launch DACK AI Web App
+    </a>
 
-<div class="note" id="downloadNote">Android APK • Download link available</div>
+    <a href="dack-ai.apk" class="btn" style="margin-top: 15px;">
+       Download Android APK
+    </a>
+
+    <div class="note">Available on Web • Android</div>
+  </div>
 </section>
+
 </main>
 
 <footer>
@@ -192,27 +198,7 @@ footer{
 </footer>
 
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
-
-// Add your APK download URL when the release is ready.
-const apkUrl = "dack-ai.apk";
-const button = document.getElementById("downloadBtn");
-const note = document.getElementById("downloadNote");
-
-button.addEventListener("click", function(event) {
-  if (!apkUrl) {
-    event.preventDefault();
-    note.textContent = "The APK download will be available soon.";
-  } else {
-    button.href = apkUrl;
-  }
-});
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
-<a href="https://jomaish201.github.io/dack-ai-website/" 
-   class="open-dack-btn" 
-   target="_blank" 
-   rel="noopener noreferrer">
-   Open DACK AI
-</a>
 </body>
 </html>
