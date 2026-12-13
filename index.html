@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090D">
+<meta name="description" content="Meet DACK AI — your intelligent AI assistant.">
+<title>DACK AI — Think Beyond</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:#08090D;color:#fff;
+  font-family:Inter,Segoe UI,Arial,sans-serif;
+  overflow-x:hidden
+}
+a{text-decoration:none;color:inherit}
+header{
+  position:sticky;top:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 8%;background:#08090Ddf;
+  backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12
+}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+.logo span{color:#ff303b}
+nav{display:flex;gap:28px;color:#b5b5c0;font-size:14px}
+nav a:hover{color:#ff4650}
+.btn{
+  display:inline-block;padding:14px 23px;border-radius:12px;
+  background:#ff303b;color:white;font-weight:800;
+  box-shadow:0 0 25px #ff303b45;transition:.25s
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #ff303b80}
+.hero{
+  min-height:650px;display:flex;align-items:center;
+  justify-content:center;text-align:center;padding:100px 20px;
+  background:radial-gradient(ellipse at 50% 35%,#6b111b45,transparent 55%)
+}
+.hero-content{max-width:850px}
+.tag{
+  display:inline-block;border:1px solid #ff303b66;
+  color:#ff737b;padding:9px 16px;border-radius:30px;
+  font-size:12px;letter-spacing:2px;margin-bottom:25px
+}
+h1{font-size:clamp(45px,8vw,88px);line-height:1.04;font-weight:900}
+h1 span{
+  background:linear-gradient(90deg,#ff303b,#ff9ca2);
+  -webkit-background-clip:text;color:transparent
+}
+.hero p{max-width:600px;margin:25px auto;color:#a7a7b3;font-size:17px;line-height:1.8}
+.hero-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:30px}
+.secondary{border:1px solid #ffffff30;background:#ffffff08}
+.orb{
+  width:150px;height:150px;border-radius:50%;margin:45px auto 0;
+  background:radial-gradient(circle at 30% 25%,#ffd5d8,#ff303b 35%,#700916 75%,#170309);
+  box-shadow:0 0 45px #ff303b90,0 0 100px #ff303b35;
+  animation:pulse 3s infinite ease-in-out
+}
+@keyframes pulse{50%{transform:scale(1.1);box-shadow:0 0 75px #ff303baa,0 0 130px #ff303b55}}
+section{padding:90px 8%}
+.section-title{text-align:center;font-size:38px;margin-bottom:15px}
+.section-sub{text-align:center;color:#9999a5;margin-bottom:45px}
+.features{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px
+}
+.feature{
+  background:linear-gradient(145deg,#171922,#101116);
+  border:1px solid #ffffff12;border-radius:20px;padding:28px;
+  transition:.3s
+}
+.feature:hover{transform:translateY(-7px);border-color:#ff303b88}
+.feature .icon{font-size:30px;margin-bottom:20px}
+.feature h3{margin-bottom:12px}
+.feature p{color:#9999a5;line-height:1.7;font-size:14px}
+.download{
+  text-align:center;border:1px solid #ff303b45;border-radius:25px;
+  background:radial-gradient(ellipse at top,#53121c55,#111219);
+  padding:65px 20px
+}
+.download p{color:#aaa;margin:18px auto 28px;max-width:500px;line-height:1.7}
+.download .btn{margin:5px}
+.note{font-size:12px;color:#777;margin-top:18px}
+footer{
+  padding:35px 8%;border-top:1px solid #ffffff12;
+  display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  color:#858591;font-size:13px
+}
+@media(max-width:650px){
+  header{padding:17px 5%}
+  nav{gap:12px;font-size:12px}
+  nav a:nth-child(2){display:none}
+  section{padding:70px 6%}
+  .section-title{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <a class="logo" href="#">DACK<span> AI</span></a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#download">Download</a>
+  </nav>
+  <a href="#download" class="btn">Get App</a>
+</header>
+
+<main>
+<section class="hero" id="about">
+  <div class="hero-content">
+    <div class="tag">YOUR PERSONAL AI ASSISTANT</div>
+    <h1>Think Beyond.<br><span>Do More.</span></h1>
+    <p>
+      Meet DACK AI — an intelligent assistant designed to help
+      you think, create, explore and get things done.
+    </p>
+    <div class="hero-actions">
+      <a href="#download" class="btn">Download DACK AI</a>
+      <a href="#features" class="btn secondary">Explore Features</a>
+    </div>
+    <div class="orb"></div>
+  </div>
+</section>
+
+<section id="features">
+  <h2 class="section-title">One AI. Many Possibilities.</h2>
+  <p class="section-sub">Everything you need in one intelligent assistant.</p>
+
+  <div class="features">
+    <div class="feature">
+      <div class="icon">✦</div>
+      <h3>Smart Conversations</h3>
+      <p>Ask questions, explore ideas and get helpful AI responses.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🎙️</div>
+      <h3>Voice Assistant</h3>
+      <p>Interact with your assistant using voice features.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📷</div>
+      <h3>Image Analysis</h3>
+      <p>Explore images and get AI-powered explanations.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📄</div>
+      <h3>Document Analysis</h3>
+      <p>Get assistance understanding supported documents.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">💬</div>
+      <h3>Chat History</h3>
+      <p>Keep track of your conversations and return to them later.</p>
+    </div>
+    <div class="feature">
+      <div class="icon">⚡</div>
+      <h3>Built for Productivity</h3>
+      <p>A clean experience designed to make everyday tasks easier.</p>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="download">
+    <div class="tag">DACK AI FOR ANDROID</div>
+    <h2 class="section-title">Your AI. Your Device.</h2>
+    <p>
+      Get the DACK AI Android app and experience your personal
+      AI assistant wherever you go.
+    </p>
+    <a href="#" class="btn" id="downloadBtn">Download APK</a>
+    <div class="note" id="downloadNote">Android APK • Download link coming soon</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">DACK<span> AI</span></div>
+  <div>© <span id="year"></span> DACK AI. All rights reserved.</div>
+  <div>Built for a smarter tomorrow.</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// Add your APK download URL when the release is ready.
+const apkUrl = "dack-ai.apk";
+const button = document.getElementById("downloadBtn");
+const note = document.getElementById("downloadNote");
+
+button.addEventListener("click", function(event) {
+  if (!apkUrl) {
+    event.preventDefault();
+    note.textContent = "The APK download will be available soon.";
+  } else {
+    button.href = apkUrl;
+  }
+});
+</script>
+</body>
+</html>
